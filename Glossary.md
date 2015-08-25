@@ -6,5 +6,5 @@
 
 * **Slide** A single image or video that has been uploaded to a Slideshow. These may be displayed one at a time on the wall, or multiple slides may be shown at once, depending on the Theme.
 
-* **Foldershow** A type of Presentation that allows the creator to use fully-custom HTML, CSS, Javascript , images, and other assets to display content on the video wall. There are particular requirements that the Foldershow must adhere to to ensure that it displays correctly. Please see Foldershow Requirements for details.
+* **Foldershow** A type of Presentation that allows the creator to use fully-custom HTML, CSS, Javascript , images, and other assets to display content on the video wall. There are particular requirements that the Foldershow must adhere to to ensure that it displays correctly. Please see [Foldershow Instructions](Foldershow-Instructions) for details.
 
