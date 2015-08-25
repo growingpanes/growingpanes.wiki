@@ -1,0 +1,1 @@
+Welcome to the Growing Panes wiki! Here you can find information about how to use the Growing Panes video wall system, how to fix potential problems that you will encounter as a user, and developer documentation for improving and expanding the system.
