@@ -1,0 +1,1 @@
+This document will tell you how to create a Foldershow, and what requirements it needs to meet in order to ensure that the system can display it properly.
