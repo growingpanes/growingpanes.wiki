@@ -19,3 +19,7 @@ At its simplest, a Foldershow is a single HTML file called `index.html` which ha
    * styles.css
  * javascript/
    * jquery.js
+
+## Mandatory Callbacks
+Please see [[Mandatory Callbacks]] for information about the required Javascript callbacks. **Your theme will not function without implementing the callbacks.**
+
