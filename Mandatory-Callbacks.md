@@ -8,7 +8,7 @@ These Javascript callback requirements apply to both Themes and Foldershows. You
         }, 10000)
     </script>
 ```
-However, this defeats the purpose of the callback, which is to ensure that static images do not stay on the screen too long. In theory, you code should call `keepAlive` only when the content on the screen has changed, like when you advance slides. This is what the built-in slideshow themes do.
+However, this defeats the purpose of the callback, which is to ensure that static images do not stay on the screen too long. Your code should call `keepAlive` only when the content on the screen has changed, like when you advance slides. This is what the built-in slideshow themes do.
 * Your Theme or Foldershow must call `GrowingPanes.done()` when it has finished displaying content and the system should move on to the next presentation.  Here's the simplest possible thing you could embed in your HTML file to call the callback after 90 seconds:
 ```html
     <script>
@@ -17,5 +17,6 @@ However, this defeats the purpose of the callback, which is to ensure that stati
         }, 90000)
     </script>
 ```
+However, this defeats the purpose of the callback, which is to ensure that one presentation does not stay on the screen too long. Your code should call `done` when your presentation has reached the end of its content, like after displaying the last slide in a slideshow. This is what the built-in slideshow themes do.
 
 The GrowingPanes JavaScript library is included automatically and these functions should be available to any Theme or Foldershow.
