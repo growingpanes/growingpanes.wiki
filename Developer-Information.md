@@ -1,0 +1,9 @@
+Growing Panes should be installed on a bare Ubuntu 14.04 server system with an nVidia graphics card capable of driving 4 displays simultaneously (the original system used a 3GB GeForce GTX 780 Ti). System configuration and installation is done using [Ansible](https://www.ansible.com/). See the playbooks in the ansible folder in this repo. Ansible is also used for updating deployments of the software. The two main pieces of software that run the system are panesd and panesfe. Google Chrome is used for the final display of HTML content on the screens.
+
+panesd is a daemon written in [Go](https://golang.org/) that controls Chrome via Chrome's built-in remote debugging interface. It is pretty simple and shouldn't require much maintenance unless some dramatic change in operation is required. Whenever a presentation ends, panesd reached out to panesfe to ask what it should play next.
+
+panesfe is where almost all of the brains are. This is a [Ruby on Rails](http://rubyonrails.org/) 4.x app which acts as a content management system for users of the systems, and serves the content that is displayed on the screens.
+
+For development and debugging purposes, the entire system can be run in a virtual machine using [Vagrant](https://www.vagrantup.com/). This is very helpful for debugging the ansible setup. For development of just the panesd and panesfe pieces, it is easier to just run panesd, panesfe, and chrome directly on your workstation.
+
+All of the original development of Growing Panes was done on linux. It would probably all run on Mac, possibly requiring some small tweaks. It would probably not run on Windows.
